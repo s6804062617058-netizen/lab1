@@ -2,9 +2,9 @@
 int main() {
 	float mid,final,q1,q2,lab,sit;
 	//assign value to variables
-	mid=75 ;final=85 ;
-	q1=40 ;q2=45 ;
-	lab=16 ;sit=15 ;
+	//mid=75 ;final=85 ;
+	//q1=40 ;q2=45 ;
+	//lab=16 ;sit=15 ;
 	scanf("%f %f %f %f %f %f",&mid,&final,&q1,&q2,&lab,&sit);
 	//scoring
 	float m=(mid*30)/100;
@@ -21,3 +21,4 @@ int main() {
 	printf("*****%5.2f******",t);
 
 }
+
